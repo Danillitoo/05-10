@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar compra - Mirror Fashion</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/produto.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="open-iconic/font/css/open-iconic-bootstrap.css">
+</head>
+<body>
+    <header class="container">
+        <h1><img src="img/logo.png" alt="Logo da Mirror Fashion"></h1>
+        <p class="sacola">
+            há um item na sacola
+        </p>
+        <nav class="menu-opcoes">
+            <ul>
+                <li><a href="reset.html">Nossa Conta</a></li>
+                <li><a href="#">Lista de Desejos</a></li>
+                <li><a href="#">Cartão Fidelidade</a></li>
+                <li><a href="index.html">Sobre</a></li>
+                <li><a href="#">Ajuda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="jumbotron jumbotron-fluid">
+        <div class="container">
+            <div class="bg-light p-5 mb-4 rounded-3">
+                <div class="container-fluid py-5">
+                    <h1 class="display-4">Ótima escolha!</h1>
+                    <p class="lead">Obrigado por comprar na Mirror Fashion! Preencha seus dados para efetivar a compra.</p>
+                    <p class="alert alert-warning" role="alert">
+                        <strong>Página de demonstração:</strong> nenhum dado digitado aqui é enviado ou armazenado.
+                        Não informe dados reais.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <h2>Sua Compra</h2>
+                    </div>
+                    <div class="card-body">
+                        <img style="position: relative;" src="img/produtos/validation_azulk.jpg" alt="Camisa validation" class="img-thumbnail mb-3">
+                        <dl>
+                            <dt>Produto</dt>
+                            <dd>camisa validation</dd>
+                            <dt>Cor</dt>
+                            <dd>azul weezer</dd>
+                            <dt>Tamanho</dt>
+                            <dd>40</dd>
+                            <dt>Preço</dt>
+                            <dd id="preco">R$ 129,90</dd>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="qtd">Quantidade:</label>
+                            <input type="number" id="qtd" min="1" max="99" value="1" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="total">Total:</label>
+                            <output id="total" class="form-control">R$ 129,90</output>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="col-md-8" id="form-checkout" novalidate>
+                <div class="row">
+                    <fieldset class="col-lg-6">
+                        <legend>Dados pessoais</legend>
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" class="form-control" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <div class="input-group mb-3">
+                                <div class="input-group-prepend">
+                                    <span class="input-group-text">@</span>
+                                </div>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="email@exemplo.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cpf">CPF</label>
+                            <input type="text" class="form-control" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+                        </div>
+                        <div class="form-group custom-control custom-checkbox">
+                            <input type="checkbox" class="custom-control-input" id="newsletter" value="sim" checked>
+                            <label class="custom-control-label" for="newsletter">
+                                Quero receber Newsletter da Mirror Fashion
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="col-lg-6">
+                        <legend>Cartão de crédito</legend>
+                        <div class="form-group">
+                            <label for="numero-cartao">Número do cartão</label>
+                            <input type="text" class="form-control" id="numero-cartao" name="numero-cartao" placeholder="0000 0000 0000 0000">
+                        </div>
+                        <div class="form-group">
+                            <div class="input-group mb-3">
+                                <div class="input-group-prepend">
+                                    <label class="input-group-text" for="bandeira-cartao">Bandeira</label>
+                                </div>
+                                <select class="custom-select" id="bandeira-cartao">
+                                    <option disabled selected>Selecione uma opção...</option>
+                                    <option value="master">MasterCard</option>
+                                    <option value="visa">VISA</option>
+                                    <option value="amex">American Express</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="validade-cartao">Validade</label>
+                            <input type="month" class="form-control" id="validade-cartao" name="validade-cartao">
+                        </div>
+                    </fieldset>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <span class="oi oi-thumb-up"></span>
+                    Confirmar Pedido
+                </button>
+                <p id="aviso-demo" class="mt-3" hidden>
+                    Demonstração: o pedido não foi enviado. Nenhum dado foi salvo.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <img src="img/pio.png" alt="Logo da Mirror Fashion">
+            <ul class="social">
+                <li><a href="https://www.instagram.com/yunlishopnaooficial/">Instagram</a></li>
+                <li><a href="https://x.com/Yunglixosnof">X</a></li>
+                <li><a href="https://orkut.com">Orkut</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>
